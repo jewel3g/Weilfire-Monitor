@@ -114,6 +114,8 @@ We welcome contributions to enhance Weilfire-Monitor!
    ```bash
    git checkout -b feature/your-feature
 
+## Engineering context and validation
 
+IoT sensing and notification research. Validate sensor calibration, false alarms and network outages; this prototype is not a certified emergency warning system.
 
-
+This repository is part of the [electronics and embedded systems portfolio](https://jewel3g.github.io). Review source files and hardware documentation for implementation details. Production readiness and compliance are not independently verified.
