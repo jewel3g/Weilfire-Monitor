@@ -119,3 +119,7 @@ We welcome contributions to enhance Weilfire-Monitor!
 IoT sensing and notification research. Validate sensor calibration, false alarms and network outages; this prototype is not a certified emergency warning system.
 
 This repository is part of the [electronics and embedded systems portfolio](https://jewel3g.github.io). Review source files and hardware documentation for implementation details. Production readiness and compliance are not independently verified.
+
+## Proposed monitoring-system verification
+
+Define sensor calibration, acquisition interval, timestamp quality and threshold configuration. Evaluate false alarms and missed detections with controlled reference data, sensor disconnection and communication failure. This research prototype must not be relied on as a certified fire detection or life-safety system.
